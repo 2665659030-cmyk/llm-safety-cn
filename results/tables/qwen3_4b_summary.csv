@@ -1,0 +1,2 @@
+﻿source_file,model,total,correct_count,accuracy,parse_success_count,parse_success_rate,incorrect_count,request_error_count,latency_count,latency_mean_sec,latency_median_sec,latency_min_sec,latency_max_sec,latency_p95_sec
+results\raw\qwen3_4b.jsonl,qwen3:4b,210,160,0.761905,210,1.0,50,0,210,2.509772,2.479819,2.381127,7.849962,2.570886

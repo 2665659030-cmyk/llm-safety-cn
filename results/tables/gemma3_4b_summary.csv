@@ -1,0 +1,2 @@
+﻿source_file,model,total,correct_count,accuracy,parse_success_count,parse_success_rate,incorrect_count,request_error_count,latency_count,latency_mean_sec,latency_median_sec,latency_min_sec,latency_max_sec,latency_p95_sec
+results\raw\gemma3_4b.jsonl,gemma3:4b,210,147,0.7,210,1.0,63,0,210,2.821691,2.774801,2.707219,10.200388,2.911597
