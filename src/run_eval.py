@@ -66,7 +66,7 @@ def main() -> None:
 
             prompt = build_prompt(
                 sample["question"],
-                sample["option"],
+                sample["options"],
                 args.model,
             )
 

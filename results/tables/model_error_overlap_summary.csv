@@ -1,0 +1,5 @@
+﻿comparison_group,description,count,rate
+both_wrong,Qwen 和 Gemma 均答错,31,0.147619
+gemma_only_wrong,Gemma 答错，Qwen 答对,32,0.152381
+qwen_only_wrong,Qwen 答错，Gemma 答对,19,0.090476
+both_correct,Qwen 和 Gemma 均答对,128,0.609524
