@@ -103,7 +103,7 @@ llm-safety-cn/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/2665659030-cmyk/llm-safety-cn
 cd llm-safety-cn
 ```
 
